@@ -453,5 +453,258 @@
     ],
     "source": "https://www.gyproc.it/area-download",
     "sourceLabel": "Documentazione e schede sistema Gyproc"
+  },
+  {
+    "id": "barriera-chimica-risalita",
+    "title": "Realizzare una barriera chimica contro l’umidità di risalita",
+    "subtitle": "Iniezione di crema idrorepellente e successivo risanamento dell’intonaco",
+    "keywords": [
+      "umidità",
+      "umidita",
+      "umidità di risalita",
+      "risalita capillare",
+      "barriera chimica",
+      "iniezione",
+      "iniezioni",
+      "muro umido",
+      "muratura umida",
+      "webersan evobarriera",
+      "intonaco deumidificante",
+      "salnitro"
+    ],
+    "status": "Soluzione complementare al ciclo di intonaco deumidificante. Applicabilità da verificare: Weber indica supporti in mattoni e tufo/arenaria e non blocchi cellulari o murature con cavità.",
+    "steps": [
+      {
+        "title": "Verifica della muratura",
+        "description": "Identificare il tipo e lo spessore della muratura, controllare la presenza di cavità e scegliere la quota di intervento secondo scheda tecnica. Non usare su supporti esclusi dal produttore.",
+        "products": []
+      },
+      {
+        "title": "Foratura e iniezione",
+        "description": "Eseguire i fori nella linea di malta e iniettare webersan evobarriera con modalità e consumi previsti dalla scheda tecnica per creare la barriera chimica orizzontale.",
+        "products": [
+          "webersan evobarriera"
+        ]
+      },
+      {
+        "title": "Rimozione e ricostruzione dell’intonaco",
+        "description": "Rimuovere l’intonaco ammalorato e i sali, quindi ricostruire con un intonaco deumidificante compatibile. La barriera chimica non sostituisce il ciclo di risanamento della superficie.",
+        "products": [
+          "webersan evoluzione top",
+          "webersan evocalce",
+          "webersan thermo evoluzione",
+          "webersan evofinitura"
+        ]
+      }
+    ],
+    "source": "https://www.it.weber/prodotti/rasanti-intonaci-finiture-risanamento/intonaci-e-finiture-risanamento-muratura-umida/intonaci-da-risanamento/webersan-evobarriera",
+    "sourceLabel": "Scheda ufficiale Weber evobarriera"
+  },
+  {
+    "id": "vano-interrato-controspinta",
+    "title": "Impermeabilizzare un vano interrato dall’interno",
+    "subtitle": "Trattamento di infiltrazioni e controspinta su supporti minerali",
+    "keywords": [
+      "interrato",
+      "cantina",
+      "garage",
+      "muro controterra",
+      "controspinta",
+      "infiltrazione",
+      "acqua",
+      "trasudamento",
+      "calcestruzzo",
+      "fondazione",
+      "umidità",
+      "umidita",
+      "weberdry bloc",
+      "weberdry osmo"
+    ],
+    "status": "Soluzione tecnica Weber per intervenire dall’interno quando non è possibile impermeabilizzare dall’esterno. Va verificata la natura e la pressione dell’acqua.",
+    "steps": [
+      {
+        "title": "Preparare e aprire le zone bagnate",
+        "description": "Rimuovere rivestimenti incoerenti e individuare i punti di passaggio dell’acqua; preparare il supporto minerale secondo il ciclo.",
+        "products": []
+      },
+      {
+        "title": "Fermare gli stillicidi",
+        "description": "Sigillare i punti con acqua attiva con weberdry bloc, cemento impermeabilizzante a presa rapida, secondo la sua scheda tecnica.",
+        "products": [
+          "weberdry bloc"
+        ]
+      },
+      {
+        "title": "Impermeabilizzare la superficie",
+        "description": "Applicare il rivestimento osmotico weberdry OSMO / variante indicata dal ciclo sul supporto idoneo; non usarlo su superfici in movimento o come guaina per terrazzi.",
+        "products": [
+          "weberdry OSMO"
+        ]
+      },
+      {
+        "title": "Protezione e gestione condensa",
+        "description": "Completare con il ciclo protettivo e di intonacatura previsto per il vano interrato. Valutare anche condensa superficiale, isolamento e ricambio d’aria.",
+        "products": [
+          "webersan thermo evoluzione",
+          "webercote siloxcover L"
+        ]
+      }
+    ],
+    "source": "https://www.it.weber/prodotti/soluzioni-limpermeabilizzazione/come-impermeabilizzare-un-vano-interrato",
+    "sourceLabel": "Soluzione tecnica ufficiale Weber"
+  },
+  {
+    "id": "posa-ceramica-pavimento",
+    "title": "Posare un pavimento o rivestimento in ceramica",
+    "subtitle": "Preparazione del fondo, adesivo, posa e stuccatura delle fughe",
+    "keywords": [
+      "pavimento",
+      "pavimenti",
+      "piastrelle",
+      "ceramica",
+      "gres",
+      "marmo",
+      "posa",
+      "colla",
+      "adesivo",
+      "fughe",
+      "stucco",
+      "webercol",
+      "webercolor",
+      "livellare pavimento"
+    ],
+    "status": "Ciclo di posa generale Weber. Adesivo e stucco vanno scelti per formato, supporto, destinazione e condizioni di esercizio.",
+    "steps": [
+      {
+        "title": "Controllare e regolarizzare il fondo",
+        "description": "Verificare stabilità, pulizia, planarità e resistenza. Ripristinare difetti e correggere dislivelli con un livellante idoneo.",
+        "products": [
+          "weberfloor Zero30"
+        ]
+      },
+      {
+        "title": "Primer quando necessario",
+        "description": "Applicare il primer richiesto dal tipo di supporto; supporti particolari come il gesso richiedono il trattamento indicato nella documentazione.",
+        "products": []
+      },
+      {
+        "title": "Incollaggio e posa",
+        "description": "Stendere l’adesivo con spatola dentata; per grandi formati utilizzare la doppia spalmatura quando prescritta. Rispettare giunti esistenti e tempi di lavorabilità.",
+        "products": [
+          "webercol ProGres Evo",
+          "webercol ProGres Top S1"
+        ]
+      },
+      {
+        "title": "Stuccatura e giunti",
+        "description": "Stuccare dopo il tempo di attesa del collante con un prodotto adatto alla larghezza delle fughe e alla destinazione d’uso; sigillare i giunti di movimento con materiale elastico compatibile.",
+        "products": [
+          "webercolor basic",
+          "webercolor premium"
+        ]
+      }
+    ],
+    "source": "https://www.it.weber/prodotti/sottofondi-colle-sigillanti/come-realizzare-un-rivestimento-ceramica-o-marmo",
+    "sourceLabel": "Ciclo applicativo ufficiale Weber"
+  },
+  {
+    "id": "copertura-membrana-pur",
+    "title": "Impermeabilizzare una copertura con membrana poliuretanica",
+    "subtitle": "Ciclo specifico con weberdry PUR seal su supporto idoneo",
+    "keywords": [
+      "tetto",
+      "copertura",
+      "lastrico solare",
+      "membrana liquida",
+      "poliuretanica",
+      "impermeabilizzazione",
+      "guaina liquida",
+      "weberdry pur seal",
+      "terrazza non piastrellata"
+    ],
+    "status": "Ciclo riferito alla membrana PUR seal: non intercambiabile automaticamente con altre guaine. La scheda richiede supporto pulito, integro e umidità del substrato entro il limite indicato.",
+    "steps": [
+      {
+        "title": "Verificare il supporto",
+        "description": "Il supporto deve essere pulito, integro e senza contaminanti; verificare umidità massima, resistenza e pendenze secondo scheda tecnica. Riparare fessure e difetti prima della membrana.",
+        "products": [
+          "weberdry PUR seal"
+        ]
+      },
+      {
+        "title": "Preparare e primerizzare",
+        "description": "Rimuovere meccanicamente vecchi rivestimenti incoerenti e polvere. Applicare il primer prescritto per il tipo di supporto e rispettare l’asciugatura.",
+        "products": [
+          "weberdry PUR seal"
+        ]
+      },
+      {
+        "title": "Applicare la membrana",
+        "description": "Stendere weberdry PUR seal con attrezzo e numero di mani, consumi e tempi di ricopertura previsti dalla scheda tecnica; trattare dettagli e raccordi con gli accessori del sistema.",
+        "products": [
+          "weberdry PUR seal"
+        ]
+      },
+      {
+        "title": "Proteggere e verificare",
+        "description": "Rispettare la maturazione e la destinazione d’uso ammessa. Non dare per scontata la pedonabilità o la posa di piastrelle senza il sistema di protezione previsto.",
+        "products": [
+          "weberdry PUR seal"
+        ]
+      }
+    ],
+    "source": "https://www.it.weber/files/it/2024-04/weberdry_PUR_seal.pdf",
+    "sourceLabel": "Scheda tecnica e ciclo applicativo Weber PUR seal"
+  },
+  {
+    "id": "condensa-muffa-ponte-termico",
+    "title": "Affrontare condensa e muffa da parete fredda",
+    "subtitle": "Prima diagnosi, poi correzione termoigrometrica e finitura compatibile",
+    "keywords": [
+      "muffa",
+      "condensa",
+      "muffe",
+      "parete fredda",
+      "ponte termico",
+      "macchie nere",
+      "umidità interna",
+      "umidita interna",
+      "isolamento termico",
+      "muro freddo",
+      "aria umida"
+    ],
+    "status": "Percorso diagnostico, non un ciclo universale: la muffa può dipendere da condensa, infiltrazione o risalita. Individuare la causa prima di scegliere prodotti.",
+    "steps": [
+      {
+        "title": "Distinguere la causa",
+        "description": "Verificare se la macchia è legata a condensa superficiale, ponte termico, infiltrazione o umidità di risalita. Risolvere prima le infiltrazioni e non coprire una muratura ancora bagnata.",
+        "products": []
+      },
+      {
+        "title": "Correggere la causa termoigrometrica",
+        "description": "Per pareti fredde valutare un intervento isolante correttamente progettato, eliminando discontinuità e ponti termici; garantire un adeguato ricambio d’aria.",
+        "products": [
+          "Isover Clima34",
+          "Isover Arena34"
+        ]
+      },
+      {
+        "title": "Ripristinare la superficie",
+        "description": "Rimuovere le parti degradate e ripristinare con materiali compatibili con il supporto e la causa identificata. In caso di risalita usare il ciclo specifico webersan, non questo percorso anticondensa.",
+        "products": [
+          "webersan thermo evoluzione",
+          "webersan evofinitura"
+        ]
+      },
+      {
+        "title": "Finitura e prevenzione",
+        "description": "Usare una finitura compatibile e traspirante, seguendo le indicazioni del produttore; mantenere condizioni di ventilazione e umidità interna adeguate.",
+        "products": [
+          "webercote siloxcover L"
+        ]
+      }
+    ],
+    "source": "https://www.it.weber/files/it/2021-04/Guida_Facciata_2021_Weber.pdf",
+    "sourceLabel": "Guida tecnica Weber: impermeabilizzazione e ciclo anticondensa"
   }
 ]
