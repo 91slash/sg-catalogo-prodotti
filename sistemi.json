@@ -1,5 +1,70 @@
 [
   {
+    "id": "risanamento-muratura-umida-salina",
+    "title": "Risanare una muratura umida e salina",
+    "subtitle": "Ciclo Weber deumidificante per umidità di risalita capillare",
+    "keywords": [
+      "umidità",
+      "umidita",
+      "umidità di risalita",
+      "risalita capillare",
+      "muro umido",
+      "muratura umida",
+      "salnitro",
+      "sali",
+      "efflorescenze",
+      "intonaco anti umidità",
+      "intonaco deumidificante",
+      "intonaco macroporoso",
+      "risanamento",
+      "muffa",
+      "intonaco scrostato",
+      "intonaco che si sfalda",
+      "parete bagnata",
+      "muro bagnato"
+    ],
+    "status": "Ciclo applicativo riportato nella soluzione tecnica ufficiale Weber. Selezionare la variante di intonaco in base al supporto e alle condizioni del cantiere.",
+    "steps": [
+      {
+        "title": "Rimuovere l’intonaco degradato",
+        "description": "Disintonacare fino ad almeno 1 m oltre i segni evidenti di umidità. Raschiare i giunti, rimuovere le parti friabili e spazzolare accuratamente la muratura.",
+        "products": []
+      },
+      {
+        "title": "Lavare e ridurre i sali",
+        "description": "Lavare abbondantemente la superficie con acqua pulita per eliminare quanto più possibile i sali; la soluzione Weber indica di eseguire il lavaggio la sera precedente l’applicazione.",
+        "products": []
+      },
+      {
+        "title": "Rinzaffo e intonaco deumidificante",
+        "description": "Scegliere in base al supporto: webersan evoluzione top (cementizio tradizionale), webersan evocalce (calce NHL) oppure webersan thermo evoluzione (termo-deumidificante alleggerito). Su muro ancora umido applicare una prima mano totalmente coprente di circa 5 mm; dopo asciugamento o circa 12 ore applicare la seconda mano. Spessore complessivo minimo superiore a 2 cm; staggiare senza comprimere.",
+        "products": [
+          "webersan evoluzione top",
+          "webersan evocalce",
+          "webersan thermo evoluzione"
+        ]
+      },
+      {
+        "title": "Rasatura traspirante",
+        "description": "Applicare webersan evofinitura in due mani. La seconda mano è indicata dopo 1–3 ore; spessore totale della finitura non oltre 3 mm.",
+        "products": [
+          "webersan evofinitura"
+        ]
+      },
+      {
+        "title": "Finitura traspirante",
+        "description": "Completare con pittura o rivestimento compatibile e altamente traspirante, scegliendo la famiglia adatta al contesto (silicati, calce o silossani) e il relativo primer indicato dal produttore. Rispettare i tempi di attesa della scheda tecnica.",
+        "products": [
+          "webercote silicacover L",
+          "webercote calcecover L",
+          "webercote siloxcover L"
+        ]
+      }
+    ],
+    "source": "https://www.it.weber/prodotti/rasanti-intonaci-finiture-risanamento/come-risanare-murature-umide-e-saline-un-unico-ciclo",
+    "sourceLabel": "Ciclo applicativo ufficiale Weber"
+  },
+  {
     "id": "balcone-terrazzo-elasto",
     "title": "Impermeabilizzare balcone o terrazzo da rivestire",
     "subtitle": "Sistema elasto-cementizio sotto ceramica",
