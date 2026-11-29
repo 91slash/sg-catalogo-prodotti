@@ -1,0 +1,89 @@
+[
+  {
+    "id": "balcone-terrazzo-elasto",
+    "title": "Impermeabilizzare balcone o terrazzo da rivestire",
+    "subtitle": "Sistema elasto-cementizio sotto ceramica",
+    "keywords": [
+      "balcone",
+      "terrazzo",
+      "impermeabilizzazione",
+      "guaina",
+      "piastrelle",
+      "ceramica",
+      "bagno",
+      "doccia"
+    ],
+    "status": "Ciclo descritto nella documentazione tecnica Weber",
+    "steps": [
+      {
+        "title": "Preparazione del supporto",
+        "description": "Verificare che il supporto sia stabile, pulito e idoneo; ripristinare eventuali parti incoerenti e regolarizzare se necessario.",
+        "products": []
+      },
+      {
+        "title": "Raccordi e punti singolari",
+        "description": "Applicare bandelle e pezzi speciali nei giunti e nei raccordi parete-pavimento/parete-parete sul prodotto ancora fresco.",
+        "products": [
+          "weberdry ELASTO"
+        ]
+      },
+      {
+        "title": "Impermeabilizzazione armata",
+        "description": "Applicare weberdry elasto1 top in due mani secondo scheda tecnica; inserire la rete prevista dal ciclo scelto.",
+        "products": [
+          "weberdry elasto1 top",
+          "webertherm RE145"
+        ]
+      },
+      {
+        "title": "Attesa e posa ceramica",
+        "description": "Il prodotto è ricopribile con ceramica dopo 24 ore secondo scheda tecnica. Scegliere adesivo e stucco compatibili con supporto e rivestimento.",
+        "products": []
+      }
+    ],
+    "source": "https://www.it.weber/come-impermeabilizzare-e-pavimentare-un-terrazzo",
+    "sourceLabel": "Ciclo applicativo ufficiale Weber"
+  },
+  {
+    "id": "box-doccia-elasto",
+    "title": "Impermeabilizzare un box doccia",
+    "subtitle": "Sistema elasto-cementizio per area bagnata",
+    "keywords": [
+      "box doccia",
+      "doccia",
+      "bagno",
+      "impermeabilizzare bagno",
+      "guaina bagno",
+      "impermeabilizzazione"
+    ],
+    "status": "Soluzione basata su prodotti e indicazioni ufficiali Weber",
+    "steps": [
+      {
+        "title": "Preparazione",
+        "description": "Controllare supporto e planarità; eliminare polvere e parti non aderenti. Preparare raccordi, angoli e passaggi impiantistici.",
+        "products": []
+      },
+      {
+        "title": "Raccordi e angoli",
+        "description": "Integrare bandelle e pezzi speciali nei raccordi parete-pavimento e parete-parete.",
+        "products": [
+          "weberdry ELASTO"
+        ]
+      },
+      {
+        "title": "Membrana impermeabilizzante",
+        "description": "Applicare weberdry elasto1 top secondo scheda tecnica e ciclo specifico per box doccia; rispettare spessori, consumi e tempi.",
+        "products": [
+          "weberdry elasto1 top"
+        ]
+      },
+      {
+        "title": "Posa del rivestimento",
+        "description": "Dopo i tempi indicati in scheda, posare il rivestimento con adesivo e sigillatura appropriati. Adesivo e stucco vanno scelti in base a piastrella e supporto.",
+        "products": []
+      }
+    ],
+    "source": "https://www.it.weber/prodotti/soluzioni-limpermeabilizzazione/impermeabilizzanti-cementizi/impermeabilizzanti-elasto-cementizi/weberdry-elasto1-top",
+    "sourceLabel": "Scheda prodotto Weber"
+  }
+]
