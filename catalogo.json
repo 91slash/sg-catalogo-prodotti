@@ -512,7 +512,8 @@
       "copertura",
       "elastomerica"
     ],
-    "url": "https://www.it.weber/prodotti/soluzioni-limpermeabilizzazione/membrane-e-sistemi-impermeabilizzanti-liquidi/guaine-impermeabilizzanti-liquide-bituminose-ed-elastomeriche/weberdry-pronto24-top"
+    "url": "https://www.it.weber/prodotti/soluzioni-limpermeabilizzazione/membrane-e-sistemi-impermeabilizzanti-liquidi/guaine-impermeabilizzanti-liquide-bituminose-ed-elastomeriche/weberdry-pronto24-top",
+    "datasheetUrl": "https://www.it.weber/files/it/2024-04/weberdry_pronto24_top.pdf"
   },
   {
     "brand": "Weber",
@@ -531,5 +532,88 @@
     ],
     "url": "https://www.it.weber/files/it/2024-04/weberdry_bloc.pdf",
     "datasheetUrl": "https://www.it.weber/files/it/2024-04/weberdry_bloc.pdf"
+  },
+  {
+    "brand": "Weber",
+    "name": "weberdry C3K",
+    "family": "Rivestimento epossi-cementizio tricomponente",
+    "keywords": [
+      "impermeabilizzante",
+      "impermeabilizzazione",
+      "rivestimento",
+      "epossidico",
+      "cementizio",
+      "pavimento",
+      "umidità"
+    ],
+    "url": "https://www.it.weber/prodotti/soluzioni-limpermeabilizzazione/membrane-e-sistemi-impermeabilizzanti-liquidi/membrane-e-sistemi-impermeabilizzanti-liquidi-poliuretanici/weberdry-c3k",
+    "datasheetUrl": "https://www.it.weber/files/it/2024-04/weberdry_C3K.pdf"
+  },
+  {
+    "brand": "Weber",
+    "name": "weberdry BU Tape",
+    "family": "Nastro butilico di rinforzo impermeabilizzante",
+    "keywords": [
+      "guaina",
+      "nastro",
+      "butilico",
+      "impermeabilizzazione",
+      "rinforzo",
+      "giunti",
+      "sigillatura",
+      "accessorio"
+    ],
+    "url": "https://www.it.weber/prodotti/soluzioni-limpermeabilizzazione/tessuti-di-rinforzo-e-accessori-membrane-liquide-e-cementizie/weberdry-bu-tape",
+    "datasheetUrl": "https://www.it.weber/files/it/2024-04/weberdry_BU_Tape.pdf"
+  },
+  {
+    "brand": "Weber",
+    "name": "weberdry DRAIN",
+    "family": "Scarico per sistemi impermeabilizzanti",
+    "keywords": [
+      "guaina",
+      "impermeabilizzazione",
+      "scarico",
+      "terrazza",
+      "balcone",
+      "drenaggio",
+      "accessorio",
+      "tnt"
+    ],
+    "url": "https://www.it.weber/files/it/2024-04/weberdry_DRAIN.pdf",
+    "datasheetUrl": "https://www.it.weber/files/it/2024-04/weberdry_DRAIN.pdf"
+  },
+  {
+    "brand": "Weber",
+    "name": "weberdry bituguaina10",
+    "family": "Membrana impermeabilizzante bitume-polimero",
+    "keywords": [
+      "guaina",
+      "bituminosa",
+      "bitume",
+      "membrana",
+      "impermeabilizzante",
+      "copertura",
+      "tetto",
+      "rotolo"
+    ],
+    "url": "https://www.it.weber/prodotti/soluzioni-limpermeabilizzazione/membrane-bitume-polimero/weberdry-bituguaina10",
+    "datasheetUrl": "https://www.it.weber/files/it/2024-04/weberdry_bituguaina10.pdf"
+  },
+  {
+    "brand": "Weber",
+    "name": "weberdry PUR seal",
+    "family": "Membrana liquida poliuretanica",
+    "keywords": [
+      "guaina",
+      "membrana",
+      "poliuretanica",
+      "impermeabilizzante",
+      "impermeabilizzazione",
+      "copertura",
+      "terrazza",
+      "pedonabile"
+    ],
+    "url": "https://www.it.weber/prodotti/soluzioni-limpermeabilizzazione/membrane-e-sistemi-impermeabilizzanti-liquidi/membrane-e-sistemi-impermeabilizzanti-liquidi-poliuretanici/weberdry-pur-seal"
   }
 ]
