@@ -68,14 +68,21 @@ async function makeSystemPdf(sys){
 }
 function renderSystems(query){
  const box=document.querySelector('#systemsResults');
- const matches=systems.filter(s=>!query.length||query.some(w=>tokens([s.title,s.subtitle,...s.keywords].join(' ')).some(t=>t.includes(w)||w.includes(t))));
+ const matches=systems.filter(s=>{
+  if(!query.length)return true;
+  const cycleNames=s.steps.flatMap(st=>st.products||[]);
+  const cycleText=tokens([s.title,s.subtitle,...s.keywords,...s.steps.map(st=>st.title+' '+st.description),...cycleNames].join(' '));
+  const productText=cycleNames.map(n=>catalog.find(p=>p.name.toLowerCase()===n.toLowerCase())).filter(Boolean).map(p=>tokens([p.name,p.brand,p.family,...p.keywords].join(' '))).flat();
+  const searchable=[...cycleText,...productText];
+  return query.some(w=>searchable.some(t=>t.includes(w)||w.includes(t)));
+ });
  document.querySelector('#systemsCount').textContent=matches.length+' sistemi';
  box.innerHTML=matches.length?matches.map((s,idx)=>'<article class="result system-card"><div class="resulttop"><strong>'+s.title+'</strong><span class="tag">Ciclo completo</span></div><p style="margin:6px 0 12px">'+s.subtitle+'</p><ol>'+s.steps.map(st=>'<li style="margin:8px 0"><strong>'+st.title+'</strong><p>'+st.description+'</p>'+(st.products.length?'<p style="margin-top:6px;color:var(--blue);font-size:13px">Prodotti: '+st.products.map(n=>{const p=catalog.find(x=>x.name.toLowerCase()===n.toLowerCase());return p?'<a href="'+(p.datasheetUrl||p.url)+'" target="_blank" rel="noopener">'+n+' ↗</a>':n}).join(' · ')+'</p>':'')+'</li>').join('')+'</ol><p style="font-size:12px;margin-top:12px"><a href="'+s.source+'" target="_blank" rel="noopener">'+s.sourceLabel+' ↗</a></p><p style="font-size:12px;margin-top:5px">'+s.status+'</p><button class="shareSystem" data-system="'+idx+'" style="margin-top:14px;padding:11px 16px;border:0;border-radius:10px;background:var(--blue);color:white;font-weight:700">Genera PDF e condividi ↗</button></article>').join(''):'<div class="empty"><p>Nessun ciclo corrispondente. Prova “terrazzo”, “balcone”, “doccia” o “guaina”.</p></div>';
 box.querySelectorAll('.shareSystem').forEach(b=>b.addEventListener('click',()=>makeSystemPdf(matches[Number(b.dataset.system)])));
 }
 function render(){
  const query=tokens(q.value),selectedBrand=brand.value;
- renderSystems(query);
+ renderSystems([...query,...(task&&taskWords[task]?tokens(taskWords[task].join(' ')):[])]);
  const found=catalog.filter(p=>{
   if(selectedBrand&&p.brand!==selectedBrand)return false;
   const text=tokens([p.name,p.brand,p.family,...p.keywords].join(' '));
