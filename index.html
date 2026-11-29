@@ -45,7 +45,7 @@ const taskWords={pareti:['pareti','parete','contropareti','cartongesso','lastre'
 const synonymMap={'guaine':'guaina','impermeabilizzazione':'impermeabilizzante','impermeabilizzanti':'impermeabilizzante','membrane':'membrana','colle':'colla','adesivi':'adesivo','rasanti':'rasante','rasature':'rasatura','isolanti':'isolante','isolamenti':'isolamento','cartongessi':'cartongesso','pannelli':'pannello'};
 function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9®™]+/g,' ').trim()}
 function tokens(s){return norm(s).split(/\s+/).filter(Boolean).map(w=>synonymMap[w]||w)}
-function chooseTask(v){task=v;document.querySelectorAll('.chip').forEach(b=>b.classList.toggle('active',b.dataset.task===v));q.value=v?(taskWords[v]||[v]).join(' '):'';render()}
+function chooseTask(v){task=v;document.querySelectorAll('.chip').forEach(b=>b.classList.toggle('active',b.dataset.task===v));q.value='';render()}
 document.querySelectorAll('[data-pick]').forEach(b=>b.addEventListener('click',()=>chooseTask(b.dataset.pick)));
 filters.addEventListener('click',e=>{const b=e.target.closest('[data-task]');if(b)chooseTask(b.dataset.task)});
 q.addEventListener('input',()=>{task='';document.querySelectorAll('.chip').forEach(b=>b.classList.toggle('active',!b.dataset.task));render()});
@@ -58,7 +58,7 @@ function render(){
   if(task&&taskWords[task]&&!taskWords[task].some(w=>text.includes(norm(w))))return false;
   return !query.length||query.every(w=>text.some(t=>t.includes(w)||w.includes(t)));
  });
- const active=!!q.value.trim()||!!selectedBrand;
+ const active=!!q.value.trim()||!!selectedBrand||!!task;
  document.querySelector('#resultsSection').hidden=!active;
  document.querySelector('#count').textContent=catalog.length+' prodotti indicizzati';
  document.querySelector('#sectionTitle').textContent=active?'Risultati della ricerca':'Esplora per lavorazione';
