@@ -36,15 +36,34 @@ input:focus,select:focus{outline:3px solid #2f6fb230;border-color:var(--blue)}
 <button class="tile" data-pick="pavimenti"><span class="emoji">▧</span><strong>Posa e pavimenti</strong><small>Adesivi e sistemi di posa</small></button>
 </div></section>
 <section class="section" id="resultsSection" hidden><div class="sectionhead"><h2>Risultati</h2><span class="count" id="resultCount"></span></div><div id="results"></div></section>
-<section class="section"><div class="empty"><h3>Catalogo tecnico in preparazione</h3><p>Stiamo organizzando le schede ufficiali per marchio e lavorazione. I prodotti verranno mostrati solo quando la descrizione e la fonte saranno verificate.</p></div></section>
+<section class="section"><div class="empty"><h3>Catalogo indicizzato</h3><p>Ricerca per nome, famiglia, lavorazione e sinonimi. Le schede e le caratteristiche tecniche si aprono dalla fonte ufficiale del produttore.</p></div></section>
 </main><div class="foot">Strumento di consultazione · Verificare sempre la documentazione tecnica aggiornata del produttore.</div>
 <script>
 const q=document.querySelector('#q'),brand=document.querySelector('#brand'),filters=document.querySelector('#filters');
-let task='';
-function chooseTask(v){task=v;document.querySelectorAll('.chip').forEach(b=>b.classList.toggle('active',b.dataset.task===v));q.value=v?({pareti:'pareti e contropareti',isolamento:'isolamento',facciate:'facciate',intonaci:'intonaci e rasature',soffitti:'soffitti acustici',pavimenti:'posa e pavimenti'}[v]||v):'';render()}
+let task='',catalog=[];
+const taskWords={pareti:['pareti','parete','contropareti','cartongesso','lastre','profili'],isolamento:['isolamento','isolante','termico','acustico','lana','insufflaggio'],facciate:['facciate','facciata','esterno','cappotto'],intonaci:['intonaci','intonaco','rasature','rasante','stucco'],soffitti:['soffitti','soffitto','controsoffitto','acustica','pannello'],pavimenti:['pavimenti','pavimento','posa','adesivo','colla']};
+const synonymMap={'guaine':'guaina','impermeabilizzazione':'impermeabilizzante','impermeabilizzanti':'impermeabilizzante','membrane':'membrana','colle':'colla','adesivi':'adesivo','rasanti':'rasante','rasature':'rasatura','isolanti':'isolante','isolamenti':'isolamento','cartongessi':'cartongesso','pannelli':'pannello'};
+function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9®™]+/g,' ').trim()}
+function tokens(s){return norm(s).split(/\s+/).filter(Boolean).map(w=>synonymMap[w]||w)}
+function chooseTask(v){task=v;document.querySelectorAll('.chip').forEach(b=>b.classList.toggle('active',b.dataset.task===v));q.value=v?(taskWords[v]||[v]).join(' '):'';render()}
 document.querySelectorAll('[data-pick]').forEach(b=>b.addEventListener('click',()=>chooseTask(b.dataset.pick)));
 filters.addEventListener('click',e=>{const b=e.target.closest('[data-task]');if(b)chooseTask(b.dataset.task)});
 q.addEventListener('input',()=>{task='';document.querySelectorAll('.chip').forEach(b=>b.classList.toggle('active',!b.dataset.task));render()});
 brand.addEventListener('change',render);
-function render(){const query=q.value.trim();const active=!!query||!!brand.value;document.querySelector('#resultsSection').hidden=!active;document.querySelector('#count').textContent=active?'Ricerca pronta':'Catalogo in allestimento';document.querySelector('#sectionTitle').textContent=active?'Ricerca catalogo':'Esplora per lavorazione';document.querySelector('#results').innerHTML='<div class="empty"><h3>Nessun prodotto verificato ancora disponibile</h3><p>La ricerca è impostata. Stiamo completando l’indice ufficiale; non mostriamo risultati ipotetici.</p></div>';document.querySelector('#resultCount').textContent='0 risultati verificati'}
+function render(){
+ const query=tokens(q.value),selectedBrand=brand.value;
+ const found=catalog.filter(p=>{
+  if(selectedBrand&&p.brand!==selectedBrand)return false;
+  const text=tokens([p.name,p.brand,p.family,...p.keywords].join(' '));
+  if(task&&taskWords[task]&&!taskWords[task].some(w=>text.includes(norm(w))))return false;
+  return !query.length||query.every(w=>text.some(t=>t.includes(w)||w.includes(t)));
+ });
+ const active=!!q.value.trim()||!!selectedBrand;
+ document.querySelector('#resultsSection').hidden=!active;
+ document.querySelector('#count').textContent=catalog.length+' prodotti indicizzati';
+ document.querySelector('#sectionTitle').textContent=active?'Risultati della ricerca':'Esplora per lavorazione';
+ document.querySelector('#resultCount').textContent=found.length+' risultati';
+ document.querySelector('#results').innerHTML=found.length?found.map(p=>'<article class="result"><div class="resulttop"><strong>'+p.name+'</strong><span class="tag">'+p.brand+'</span></div><p style="margin:8px 0">'+p.family+'</p><p style="font-size:13px">Categoria: '+p.keywords.slice(0,4).join(' · ')+'</p><p style="margin-top:10px"><a href="'+p.url+'" target="_blank" rel="noopener">Fonte ufficiale / scheda prodotto ↗</a></p></article>').join(''):'<div class="empty"><h3>Nessun risultato nell’indice attuale</h3><p>Prova un sinonimo oppure seleziona un marchio diverso. L’indice viene ampliato con i cataloghi ufficiali.</p></div>';
+}
+fetch('catalogo.json').then(r=>{if(!r.ok)throw new Error('catalogo non caricato');return r.json()}).then(data=>{catalog=data;render()}).catch(()=>{document.querySelector('#count').textContent='Errore caricamento catalogo';document.querySelector('#results').innerHTML='<div class="empty">Impossibile caricare il catalogo. Ricarica la pagina.</div>'});
 </script></body></html>
