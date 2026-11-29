@@ -94,10 +94,9 @@
       },
       {
         "title": "Impermeabilizzazione armata",
-        "description": "Applicare weberdry elasto1 top in due mani secondo scheda tecnica; inserire la rete prevista dal ciclo scelto.",
+        "description": "Applicare weberdry elasto1 top secondo scheda tecnica e ciclo scelto. Inserire eventuale armatura solo se prevista dalla specifica configurazione e con il materiale indicato nella documentazione.",
         "products": [
-          "weberdry elasto1 top",
-          "webertherm RE145"
+          "weberdry elasto1 top"
         ]
       },
       {
@@ -303,8 +302,7 @@
         "description": "Montare lastre o pannelli rispettando il modulo, i bordi e le istruzioni del produttore. Per pannelli acustici, non coprire o verniciare la superficie assorbente se non ammesso.",
         "products": [
           "Ecophon Focus™",
-          "Ecophon Hygiene™",
-          "Ecophon Akusto™ Wall"
+          "Ecophon Hygiene™"
         ]
       }
     ],
