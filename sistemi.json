@@ -706,5 +706,181 @@
     ],
     "source": "https://www.it.weber/files/it/2021-04/Guida_Facciata_2021_Weber.pdf",
     "sourceLabel": "Guida tecnica Weber: impermeabilizzazione e ciclo anticondensa"
+  },
+  {
+    "id": "pannelli-acustici-parete",
+    "title": "Migliorare l’assorbimento acustico di una parete",
+    "subtitle": "Pannelli fonoassorbenti Ecophon a parete",
+    "keywords": [
+      "acustica",
+      "rumore",
+      "fonoassorbente",
+      "pannello acustico",
+      "parete acustica",
+      "riverbero",
+      "Ecophon Akusto Wall",
+      "pannelli a parete"
+    ],
+    "status": "Soluzione di assorbimento acustico interno; non equivale da sola a insonorizzare o isolare acusticamente tra due locali.",
+    "steps": [
+      {
+        "title": "Valutare il problema acustico",
+        "description": "Distinguere riverbero interno da trasmissione del rumore tra ambienti. I pannelli assorbenti riducono il riverbero, ma non sostituiscono una parete fonoisolante.",
+        "products": []
+      },
+      {
+        "title": "Scegliere pannello e area di posa",
+        "description": "Selezionare il pannello, il formato e la superficie da trattare in funzione dell’ambiente e del risultato acustico desiderato.",
+        "products": [
+          "Ecophon Akusto™ Wall"
+        ]
+      },
+      {
+        "title": "Installare il sistema",
+        "description": "Montare pannelli e accessori secondo le istruzioni e le distanze dal supporto previste dal produttore.",
+        "products": [
+          "Ecophon Akusto™ Wall"
+        ]
+      }
+    ],
+    "source": "https://www.ecophon.com/it/product-selector/",
+    "sourceLabel": "Selettore ufficiale Ecophon"
+  },
+  {
+    "id": "intonaco-acustico-spruzzo",
+    "title": "Realizzare una finitura con intonaco acustico",
+    "subtitle": "Sistema fonoassorbente a spruzzo Ecophon Fade ONE Smooth",
+    "keywords": [
+      "intonaco acustico",
+      "acustica",
+      "fonoassorbente",
+      "riverbero",
+      "soffitto",
+      "spruzzo",
+      "rasatura acustica",
+      "Ecophon Fade ONE Smooth"
+    ],
+    "status": "Verificare supporto, primer, spessore e modalità di applicazione nella documentazione tecnica del sistema Ecophon.",
+    "steps": [
+      {
+        "title": "Preparare il supporto",
+        "description": "Verificare che la superficie sia stabile, pulita e idonea al sistema; applicare il fondo previsto.",
+        "products": []
+      },
+      {
+        "title": "Applicare il sistema acustico",
+        "description": "Applicare Ecophon Fade ONE Smooth con il metodo, gli spessori e le condizioni ambientali prescritti dal produttore.",
+        "products": [
+          "Ecophon Fade™ ONE Smooth"
+        ]
+      },
+      {
+        "title": "Controllare la finitura",
+        "description": "Rispettare asciugatura e indicazioni di manutenzione; non sovraverniciare o alterare il trattamento acustico senza conferma del produttore.",
+        "products": [
+          "Ecophon Fade™ ONE Smooth"
+        ]
+      }
+    ],
+    "source": "https://www.ecophon.com/it/product-selector/",
+    "sourceLabel": "Selettore ufficiale Ecophon"
+  },
+  {
+    "id": "parete-resistenza-fuoco-cartongesso",
+    "title": "Realizzare una parete in cartongesso con prestazione al fuoco",
+    "subtitle": "Sistema Gyproc con lastre Fireline",
+    "keywords": [
+      "fuoco",
+      "antincendio",
+      "resistenza al fuoco",
+      "parete rei",
+      "parete EI",
+      "cartongesso ignifugo",
+      "Gyproc Fireline",
+      "protezione passiva"
+    ],
+    "status": "La resistenza al fuoco è attribuita alla configurazione completa certificata, non alla sola lastra. Scegliere una scheda di sistema con stratigrafia e dettagli corrispondenti.",
+    "steps": [
+      {
+        "title": "Definire la prestazione richiesta",
+        "description": "Individuare la classe EI/REI richiesta e scegliere la scheda di sistema Gyproc verificata per altezza, supporti e condizioni di posa.",
+        "products": []
+      },
+      {
+        "title": "Montare la struttura",
+        "description": "Installare guide e montanti della sezione e dell’interasse previsti dal sistema selezionato.",
+        "products": [
+          "Gyproc Metalframe montanti e guide parete"
+        ]
+      },
+      {
+        "title": "Posare le lastre previste",
+        "description": "Applicare il numero, tipo e spessore di lastre Fireline indicati nella scheda; rispettare giunti, viti, sigillature e attraversamenti impiantistici.",
+        "products": [
+          "Gyproc Fireline"
+        ]
+      },
+      {
+        "title": "Stuccare e completare",
+        "description": "Trattare giunti e dettagli con i materiali indicati nella configurazione certificata; non sostituire componenti senza verifica.",
+        "products": [
+          "Gyproc EvoPlus Premium"
+        ]
+      }
+    ],
+    "source": "https://www.gyproc.it/Documenti%20correlati/cataloghi/cat-walls-ceilings-sistemi-integrati-edilizia-2026.pdf",
+    "sourceLabel": "Catalogo sistemi Gyproc 2026"
+  },
+  {
+    "id": "parete-cartongesso-ambienti-umidi",
+    "title": "Realizzare una parete in cartongesso per bagno o ambiente umido",
+    "subtitle": "Lastre Gyproc Hydro per ambienti interni con umidità",
+    "keywords": [
+      "bagno",
+      "ambiente umido",
+      "umidità",
+      "umidita",
+      "cartongesso idro",
+      "lastra idrorepellente",
+      "Gyproc Hydro 13",
+      "Habito Forte Hydro",
+      "parete bagno",
+      "doccia"
+    ],
+    "status": "Lastra idonea per ambienti umidi non significa impermeabilizzazione del box doccia. Nelle zone direttamente bagnate prevedere il sistema impermeabilizzante separato previsto dal produttore.",
+    "steps": [
+      {
+        "title": "Definire l’esposizione all’acqua",
+        "description": "Distinguere ambiente umido da zona direttamente esposta all’acqua. Per il box doccia e le zone bagnate prevedere un ciclo impermeabilizzante dedicato.",
+        "products": []
+      },
+      {
+        "title": "Struttura e isolamento",
+        "description": "Montare la struttura metallica e inserire l’isolante, se previsto dal sistema e dalle esigenze termoacustiche.",
+        "products": [
+          "Gyproc Metalframe montanti e guide parete",
+          "Isover Arena34"
+        ]
+      },
+      {
+        "title": "Posare le lastre Hydro",
+        "description": "Installare le lastre idonee all’ambiente umido rispettando fissaggi, giunti e stratigrafia della scheda di sistema.",
+        "products": [
+          "Gyproc Hydro 13",
+          "Gyproc Habito® Forte Hydro"
+        ]
+      },
+      {
+        "title": "Trattare giunti e zone bagnate",
+        "description": "Stuccare con il sistema compatibile e, nelle zone direttamente esposte all’acqua, realizzare la membrana impermeabilizzante e i raccordi prescritti.",
+        "products": [
+          "Gyproc EvoPlus Premium",
+          "weberdry ELASTO",
+          "weberdry elasto1 top"
+        ]
+      }
+    ],
+    "source": "https://www.gyproc.it/area-download",
+    "sourceLabel": "Schede di sistema e documentazione Gyproc"
   }
 ]
