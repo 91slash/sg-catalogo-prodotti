@@ -39,6 +39,7 @@ input:focus,select:focus{outline:3px solid #2f6fb230;border-color:var(--blue)}
 <section class="section" id="resultsSection" hidden><div class="sectionhead"><h2>Risultati</h2><span class="count" id="resultCount"></span></div><div id="results"></div></section>
 <section class="section"><div class="empty"><h3>Catalogo indicizzato</h3><p>Ricerca per nome, famiglia, lavorazione e sinonimi. Le schede e le caratteristiche tecniche si aprono dalla fonte ufficiale del produttore.</p></div></section>
 </main><div id="detailModal" class="detailBackdrop" hidden role="dialog" aria-modal="true" aria-labelledby="detailName"><div class="detailBox"><button class="closeDetail" id="closeDetail" aria-label="Chiudi">×</button><span class="tag" id="detailBrand"></span><h2 id="detailName"></h2><p id="detailFamily"></p><p id="detailKeywords"></p><div class="detailActions" id="detailActions"></div><p style="font-size:12px;margin-top:18px">Verifica sempre revisione e validità della scheda tecnica sul sito del produttore.</p></div></div><div class="foot">Strumento di consultazione · Verificare sempre la documentazione tecnica aggiornata del produttore.</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 <script>
 const q=document.querySelector('#q'),brand=document.querySelector('#brand'),filters=document.querySelector('#filters');
 let task='',catalog=[],systems=[];
@@ -51,11 +52,25 @@ document.querySelectorAll('[data-pick]').forEach(b=>b.addEventListener('click',(
 filters.addEventListener('click',e=>{const b=e.target.closest('[data-task]');if(b)chooseTask(b.dataset.task)});
 q.addEventListener('input',()=>{task='';document.querySelectorAll('.chip').forEach(b=>b.classList.toggle('active',!b.dataset.task));render()});
 brand.addEventListener('change',render);
+async function makeSystemPdf(sys){
+ if(!window.jspdf||!window.jspdf.jsPDF){alert('Generatore PDF non caricato. Controlla la connessione e riprova.');return;}
+ const {jsPDF}=window.jspdf;const doc=new jsPDF({unit:'mm',format:'a4'});const left=17,right=193;let y=20;
+ const line=(txt,size=10,bold=false,color=[45,55,65])=>{doc.setFont('helvetica',bold?'bold':'normal');doc.setFontSize(size);doc.setTextColor(...color);const rows=doc.splitTextToSize(String(txt),right-left);if(y+rows.length*(size*.48+2)>278){doc.addPage();y=18;}doc.text(rows,left,y);y+=rows.length*(size*.48+2);};
+ doc.setFont('helvetica','bold');doc.setFontSize(18);doc.setTextColor(30,70,110);doc.text('CICLO APPLICATIVO',left,y);y+=10;
+ line(sys.title,15,true,[25,45,70]);line(sys.subtitle,11,false);y+=3;
+ line('Sequenza di applicazione',12,true);sys.steps.forEach((st,i)=>{y+=2;line((i+1)+'. '+st.title,11,true);line(st.description,10);if(st.products&&st.products.length){line('Prodotti: '+st.products.join(', '),10,true,[30,80,130]);st.products.forEach(n=>{const p=catalog.find(x=>x.name.toLowerCase()===n.toLowerCase());if(p)line('Scheda tecnica: '+(p.datasheetUrl||p.url),8,false,[30,80,130]);});}});
+ y+=4;line('Documentazione e approfondimenti',11,true);line(sys.sourceLabel+': '+sys.source,8,false,[30,80,130]);y+=3;line('Nota: ciclo sintetico di consultazione. Verificare sempre supporto, condizioni di posa, consumi, spessori e tempi nella documentazione tecnica aggiornata del produttore e nel progetto.',8,false,[90,90,90]);
+ line('Catalogo Saint-Gobain — schede e fonti ufficiali',8,false,[90,90,90]);
+ const blob=doc.output('blob');const file=new File([blob],sys.title.replace(/[^a-z0-9]+/gi,'-').toLowerCase()+'.pdf',{type:'application/pdf'});
+ try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:sys.title,text:'Ciclo applicativo e prodotti consigliati'});return;}}catch(e){if(e.name==='AbortError')return;}
+ const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=file.name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),15000);alert('PDF generato. Apri il PDF scaricato e usa Condividi per inviarlo su WhatsApp o email.');
+}
 function renderSystems(query){
  const box=document.querySelector('#systemsResults');
  const matches=systems.filter(s=>!query.length||query.some(w=>tokens([s.title,s.subtitle,...s.keywords].join(' ')).some(t=>t.includes(w)||w.includes(t))));
  document.querySelector('#systemsCount').textContent=matches.length+' sistemi';
- box.innerHTML=matches.length?matches.map(s=>'<article class="result system-card"><div class="resulttop"><strong>'+s.title+'</strong><span class="tag">Ciclo completo</span></div><p style="margin:6px 0 12px">'+s.subtitle+'</p><ol>'+s.steps.map(st=>'<li style="margin:8px 0"><strong>'+st.title+'</strong><p>'+st.description+'</p>'+(st.products.length?'<p style="margin-top:6px;color:var(--blue);font-size:13px">Prodotti: '+st.products.map(n=>{const p=catalog.find(x=>x.name.toLowerCase()===n.toLowerCase());return p?'<a href="'+(p.datasheetUrl||p.url)+'" target="_blank" rel="noopener">'+n+' ↗</a>':n}).join(' · ')+'</p>':'')+'</li>').join('')+'</ol><p style="font-size:12px;margin-top:12px"><a href="'+s.source+'" target="_blank" rel="noopener">'+s.sourceLabel+' ↗</a></p><p style="font-size:12px;margin-top:5px">'+s.status+'</p></article>').join(''):'<div class="empty"><p>Nessun ciclo corrispondente. Prova “terrazzo”, “balcone”, “doccia” o “guaina”.</p></div>';
+ box.innerHTML=matches.length?matches.map((s,idx)=>'<article class="result system-card"><div class="resulttop"><strong>'+s.title+'</strong><span class="tag">Ciclo completo</span></div><p style="margin:6px 0 12px">'+s.subtitle+'</p><ol>'+s.steps.map(st=>'<li style="margin:8px 0"><strong>'+st.title+'</strong><p>'+st.description+'</p>'+(st.products.length?'<p style="margin-top:6px;color:var(--blue);font-size:13px">Prodotti: '+st.products.map(n=>{const p=catalog.find(x=>x.name.toLowerCase()===n.toLowerCase());return p?'<a href="'+(p.datasheetUrl||p.url)+'" target="_blank" rel="noopener">'+n+' ↗</a>':n}).join(' · ')+'</p>':'')+'</li>').join('')+'</ol><p style="font-size:12px;margin-top:12px"><a href="'+s.source+'" target="_blank" rel="noopener">'+s.sourceLabel+' ↗</a></p><p style="font-size:12px;margin-top:5px">'+s.status+'</p><button class="shareSystem" data-system="'+idx+'" style="margin-top:14px;padding:11px 16px;border:0;border-radius:10px;background:var(--blue);color:white;font-weight:700">Genera PDF e condividi ↗</button></article>').join(''):'<div class="empty"><p>Nessun ciclo corrispondente. Prova “terrazzo”, “balcone”, “doccia” o “guaina”.</p></div>';
+box.querySelectorAll('.shareSystem').forEach(b=>b.addEventListener('click',()=>makeSystemPdf(matches[Number(b.dataset.system)])));
 }
 function render(){
  const query=tokens(q.value),selectedBrand=brand.value;
