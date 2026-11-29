@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#172c45"><title>SG Catalogo prodotti</title>
+<style>
+:root{--navy:#172c45;--blue:#2f6fb2;--bg:#f3f6f9;--ink:#182638;--muted:#66778a;--line:#dce4ec;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{background:var(--navy);color:white;padding:22px max(20px,calc((100% - 1100px)/2));display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-weight:800;font-size:19px;letter-spacing:.2px}.sub{color:#c8d6e5;font-size:13px}
+main{max-width:1100px;margin:30px auto;padding:0 20px}.hero{background:white;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 8px 28px #20334b0a}
+h1{font-size:clamp(26px,4vw,38px);line-height:1.12;margin:0 0 10px;color:var(--navy)}p{margin:0;color:var(--muted)}
+.searchrow{display:grid;grid-template-columns:1fr 190px;gap:12px;margin-top:24px}
+input,select{width:100%;border:1px solid #cbd6e1;border-radius:12px;padding:15px 16px;font:inherit;background:white;color:var(--ink)}
+input:focus,select:focus{outline:3px solid #2f6fb230;border-color:var(--blue)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.chip{border:1px solid var(--line);background:#fff;border-radius:99px;padding:8px 14px;color:#40546a;cursor:pointer}.chip.active{background:var(--navy);color:white;border-color:var(--navy)}
+.section{margin:28px 0}.sectionhead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}h2{font-size:20px;margin:0;color:var(--navy)}.count{font-size:13px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.tile{background:white;border:1px solid var(--line);border-radius:14px;padding:18px;text-align:left;cursor:pointer;transition:.15s}.tile:hover{border-color:#8aa9c8;transform:translateY(-1px)}.tile .emoji{font-size:25px}.tile strong{display:block;margin:8px 0 4px}.tile small{color:var(--muted)}
+.result{background:white;border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}.resulttop{display:flex;justify-content:space-between;gap:10px}.tag{font-size:12px;border-radius:6px;background:#eaf1f8;color:#315d88;padding:4px 8px;white-space:nowrap}.empty{background:white;border:1px dashed #cbd6e1;border-radius:14px;padding:28px;text-align:center}.empty h3{margin:0 0 8px;color:var(--navy)}.foot{font-size:12px;text-align:center;color:#8492a1;padding:25px}
+@media(max-width:700px){.searchrow{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:22px}header{padding:18px 20px}}@media(max-width:420px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div><div class="brand">SG · Catalogo prodotti</div><div class="sub">Ricerca per lavorazione e necessità</div></div><div class="sub">Gyproc · Isover · Weber · Ecophon</div></header>
+<main>
+<section class="hero"><h1>Trova il sistema giusto<br>partendo dal lavoro da fare.</h1><p>Cerca una lavorazione, una prestazione o il nome di un prodotto. I risultati saranno accompagnati da fonte e scheda tecnica.</p>
+<div class="searchrow"><input id="q" type="search" placeholder="Es. parete divisoria, isolamento acustico…" aria-label="Cerca per lavorazione o prodotto"><select id="brand" aria-label="Filtra per marchio"><option value="">Tutti i marchi</option><option>Gyproc</option><option>Isover</option><option>Weber</option><option>Ecophon</option></select></div>
+<div class="filters" id="filters"><button class="chip active" data-task="">Tutte le lavorazioni</button><button class="chip" data-task="pareti">Pareti e contropareti</button><button class="chip" data-task="isolamento">Isolamento</button><button class="chip" data-task="facciate">Facciate</button><button class="chip" data-task="intonaci">Intonaci e rasature</button><button class="chip" data-task="soffitti">Soffitti acustici</button></div></section>
+<section class="section"><div class="sectionhead"><h2 id="sectionTitle">Esplora per lavorazione</h2><span class="count" id="count">Catalogo in allestimento</span></div>
+<div class="grid" id="tiles">
+<button class="tile" data-pick="pareti"><span class="emoji">▤</span><strong>Pareti e contropareti</strong><small>Sistemi a secco</small></button>
+<button class="tile" data-pick="isolamento"><span class="emoji">⌂</span><strong>Isolamento</strong><small>Soluzioni termiche e acustiche</small></button>
+<button class="tile" data-pick="facciate"><span class="emoji">▥</span><strong>Facciate</strong><small>Sistemi e componenti</small></button>
+<button class="tile" data-pick="intonaci"><span class="emoji">▱</span><strong>Intonaci e rasature</strong><small>Preparazione e finitura</small></button>
+<button class="tile" data-pick="soffitti"><span class="emoji">▦</span><strong>Soffitti acustici</strong><small>Comfort e assorbimento</small></button>
+<button class="tile" data-pick="pavimenti"><span class="emoji">▧</span><strong>Posa e pavimenti</strong><small>Adesivi e sistemi di posa</small></button>
+</div></section>
+<section class="section" id="resultsSection" hidden><div class="sectionhead"><h2>Risultati</h2><span class="count" id="resultCount"></span></div><div id="results"></div></section>
+<section class="section"><div class="empty"><h3>Catalogo tecnico in preparazione</h3><p>Stiamo organizzando le schede ufficiali per marchio e lavorazione. I prodotti verranno mostrati solo quando la descrizione e la fonte saranno verificate.</p></div></section>
+</main><div class="foot">Strumento di consultazione · Verificare sempre la documentazione tecnica aggiornata del produttore.</div>
+<script>
+const q=document.querySelector('#q'),brand=document.querySelector('#brand'),filters=document.querySelector('#filters');
+let task='';
+function chooseTask(v){task=v;document.querySelectorAll('.chip').forEach(b=>b.classList.toggle('active',b.dataset.task===v));q.value=v?({pareti:'pareti e contropareti',isolamento:'isolamento',facciate:'facciate',intonaci:'intonaci e rasature',soffitti:'soffitti acustici',pavimenti:'posa e pavimenti'}[v]||v):'';render()}
+document.querySelectorAll('[data-pick]').forEach(b=>b.addEventListener('click',()=>chooseTask(b.dataset.pick)));
+filters.addEventListener('click',e=>{const b=e.target.closest('[data-task]');if(b)chooseTask(b.dataset.task)});
+q.addEventListener('input',()=>{task='';document.querySelectorAll('.chip').forEach(b=>b.classList.toggle('active',!b.dataset.task));render()});
+brand.addEventListener('change',render);
+function render(){const query=q.value.trim();const active=!!query||!!brand.value;document.querySelector('#resultsSection').hidden=!active;document.querySelector('#count').textContent=active?'Ricerca pronta':'Catalogo in allestimento';document.querySelector('#sectionTitle').textContent=active?'Ricerca catalogo':'Esplora per lavorazione';document.querySelector('#results').innerHTML='<div class="empty"><h3>Nessun prodotto verificato ancora disponibile</h3><p>La ricerca è impostata. Stiamo completando l’indice ufficiale; non mostriamo risultati ipotetici.</p></div>';document.querySelector('#resultCount').textContent='0 risultati verificati'}
+</script></body></html>
