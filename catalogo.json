@@ -882,5 +882,111 @@
       "webercote"
     ],
     "url": "https://www.it.weber/prodotti/pitture-e-rivestimenti"
+  },
+  {
+    "brand": "Weber",
+    "name": "weberdry OSMO",
+    "family": "Impermeabilizzante osmotico cementizio",
+    "keywords": [
+      "osmotico",
+      "impermeabilizzante",
+      "impermeabilizzazione",
+      "controspinta",
+      "interrato",
+      "cantina",
+      "muro controterra",
+      "calcestruzzo",
+      "acqua",
+      "umidità"
+    ],
+    "url": "https://www.it.weber/prodotti/soluzioni-limpermeabilizzazione/impermeabilizzanti-cementizi/impermeabilizzanti-cementizi-osmotici/weberdry-osmo"
+  },
+  {
+    "brand": "Weber",
+    "name": "webercol ProGres Evo",
+    "family": "Adesivo cementizio per ceramica",
+    "keywords": [
+      "adesivo",
+      "colla",
+      "piastrelle",
+      "ceramica",
+      "gres",
+      "pavimento",
+      "pavimenti",
+      "rivestimento",
+      "posa",
+      "webercol"
+    ],
+    "url": "https://www.it.weber/prodotti/sottofondi-colle-sigillanti"
+  },
+  {
+    "brand": "Weber",
+    "name": "webercol ProGres Top S1",
+    "family": "Adesivo cementizio deformabile ad alte prestazioni",
+    "keywords": [
+      "adesivo",
+      "colla",
+      "piastrelle",
+      "ceramica",
+      "gres",
+      "grande formato",
+      "pavimento",
+      "pavimenti",
+      "rivestimento",
+      "posa",
+      "S1",
+      "webercol"
+    ],
+    "url": "https://www.it.weber/prodotti/sottofondi-colle-sigillanti"
+  },
+  {
+    "brand": "Weber",
+    "name": "webercolor basic",
+    "family": "Stucco cementizio per fughe fino a 4 mm",
+    "keywords": [
+      "stucco",
+      "fughe",
+      "fuga",
+      "piastrelle",
+      "ceramica",
+      "pavimento",
+      "rivestimento",
+      "sigillatura"
+    ],
+    "url": "https://www.it.weber/prodotti/sottofondi-colle-sigillanti"
+  },
+  {
+    "brand": "Weber",
+    "name": "webercolor premium",
+    "family": "Stucco cementizio decorativo per fughe",
+    "keywords": [
+      "stucco",
+      "fughe",
+      "fuga",
+      "piastrelle",
+      "ceramica",
+      "pavimento",
+      "rivestimento",
+      "idrorepellente",
+      "anti muffa"
+    ],
+    "url": "https://www.it.weber/prodotti/sottofondi-colle-sigillanti"
+  },
+  {
+    "brand": "Weber",
+    "name": "weberfloor Zero30",
+    "family": "Livellante rasante a presa rapida per pavimenti e pareti",
+    "keywords": [
+      "livellante",
+      "autolivellante",
+      "rasante",
+      "pavimento",
+      "pavimenti",
+      "regolarizzare",
+      "livellare",
+      "sottofondo",
+      "ceramica"
+    ],
+    "url": "https://www.it.weber/prodotti/sottofondi-colle-sigillanti"
   }
 ]
