@@ -318,7 +318,8 @@
       "bituminosa",
       "amianto"
     ],
-    "url": "https://www.it.weber/prodotti/soluzioni-limpermeabilizzazione/membrane-e-sistemi-impermeabilizzanti-liquidi/guaine-impermeabilizzanti-liquide-bituminose-ed-elastomeriche/weberdry-pronto24"
+    "url": "https://www.it.weber/prodotti/soluzioni-limpermeabilizzazione/membrane-e-sistemi-impermeabilizzanti-liquidi/guaine-impermeabilizzanti-liquide-bituminose-ed-elastomeriche/weberdry-pronto24",
+    "datasheetUrl": "https://www.it.weber/files/it/2026-03/PDS-IT-weberdry%20pronto24.pdf"
   },
   {
     "brand": "Weber",
@@ -461,5 +462,74 @@
       "telo"
     ],
     "url": "https://www.ecophon.com/it/product-selector/"
+  },
+  {
+    "brand": "Weber",
+    "name": "weberdry pronto25",
+    "family": "Guaina liquida elastomerica fibrata",
+    "keywords": [
+      "guaina",
+      "impermeabilizzante",
+      "impermeabilizzazione",
+      "membrana",
+      "terrazza",
+      "balcone",
+      "copertura",
+      "pedonabile",
+      "elastomerica"
+    ],
+    "url": "https://www.it.weber/files/it/2024-04/weberdry_pronto25.pdf",
+    "datasheetUrl": "https://www.it.weber/files/it/2024-04/weberdry_pronto25.pdf"
+  },
+  {
+    "brand": "Weber",
+    "name": "weberdry pronto TF",
+    "family": "Guaina liquida protettiva per coperture",
+    "keywords": [
+      "guaina",
+      "impermeabilizzante",
+      "copertura",
+      "tetto",
+      "membrana",
+      "riflettente",
+      "protezione",
+      "impermeabilizzazione"
+    ],
+    "url": "https://www.it.weber/prodotti/soluzioni-limpermeabilizzazione/membrane-e-sistemi-impermeabilizzanti-liquidi/guaine-liquide-protettive-coperture/weberdry-pronto-tf",
+    "datasheetUrl": "https://www.it.weber/files/it/2024-04/weberdry_pronto_TF.pdf"
+  },
+  {
+    "brand": "Weber",
+    "name": "weberdry pronto24 top",
+    "family": "Guaina liquida elastomerica impermeabilizzante",
+    "keywords": [
+      "guaina",
+      "impermeabilizzante",
+      "impermeabilizzazione",
+      "membrana",
+      "terrazza",
+      "balcone",
+      "copertura",
+      "elastomerica"
+    ],
+    "url": "https://www.it.weber/prodotti/soluzioni-limpermeabilizzazione/membrane-e-sistemi-impermeabilizzanti-liquidi/guaine-impermeabilizzanti-liquide-bituminose-ed-elastomeriche/weberdry-pronto24-top"
+  },
+  {
+    "brand": "Weber",
+    "name": "weberdry bloc",
+    "family": "Cemento impermeabilizzante a presa rapida",
+    "keywords": [
+      "guaina",
+      "impermeabilizzante",
+      "impermeabilizzazione",
+      "infiltrazione",
+      "acqua",
+      "controspinta",
+      "muro",
+      "platea",
+      "cemento"
+    ],
+    "url": "https://www.it.weber/files/it/2024-04/weberdry_bloc.pdf",
+    "datasheetUrl": "https://www.it.weber/files/it/2024-04/weberdry_bloc.pdf"
   }
 ]
