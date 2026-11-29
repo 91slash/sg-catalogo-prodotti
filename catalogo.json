@@ -834,5 +834,53 @@
       "intonaco antiumido"
     ],
     "url": "https://www.it.weber/prodotti/rasanti-intonaci-finiture-risanamento/intonaci-e-finiture-risanamento-muratura-umida/intonaci-da-risanamento/webersan-evorestauro"
+  },
+  {
+    "brand": "Weber",
+    "name": "webercote silicacover L",
+    "family": "Pittura minerale ai silicati di potassio",
+    "keywords": [
+      "pittura",
+      "finitura",
+      "traspirante",
+      "silicati",
+      "muratura umida",
+      "risanamento",
+      "facciata",
+      "webercote"
+    ],
+    "url": "https://www.it.weber/prodotti/pitture-e-rivestimenti"
+  },
+  {
+    "brand": "Weber",
+    "name": "webercote calcecover L",
+    "family": "Pittura a base di calce per finiture traspiranti",
+    "keywords": [
+      "pittura",
+      "finitura",
+      "traspirante",
+      "calce",
+      "muratura umida",
+      "risanamento",
+      "restauro",
+      "webercote"
+    ],
+    "url": "https://www.it.weber/prodotti/pitture-e-rivestimenti"
+  },
+  {
+    "brand": "Weber",
+    "name": "webercote siloxcover L",
+    "family": "Pittura colorata ai silossani",
+    "keywords": [
+      "pittura",
+      "finitura",
+      "traspirante",
+      "silossani",
+      "muratura umida",
+      "risanamento",
+      "facciata",
+      "webercote"
+    ],
+    "url": "https://www.it.weber/prodotti/pitture-e-rivestimenti"
   }
 ]
