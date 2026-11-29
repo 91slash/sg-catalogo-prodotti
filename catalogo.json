@@ -988,5 +988,90 @@
       "ceramica"
     ],
     "url": "https://www.it.weber/prodotti/autolivellanti-massetti-e-rivestimenti-resinosi/massetti-fluidi/livellanti-rasanti-basso-spessore/weberfloor-zero30"
+  },
+  {
+    "brand": "Weber",
+    "name": "webertherm family black",
+    "family": "Sistema ETICS certificato ETA con pannelli EPS grafite",
+    "keywords": [
+      "cappotto",
+      "facciata",
+      "isolamento termico",
+      "etics",
+      "sistema certificato",
+      "eps",
+      "pannello",
+      "webertherm",
+      "family black"
+    ],
+    "url": "https://www.it.weber/prodotti/isolamento-termico-e-acustico/sistemi-di-isolamento-termico-cappotto-etics/sistemi-con-pannelli-eps/webertherm-family-black"
+  },
+  {
+    "brand": "Weber",
+    "name": "webertherm LV034",
+    "family": "Pannello in lana di vetro per sistema ETICS",
+    "keywords": [
+      "cappotto",
+      "facciata",
+      "isolamento termico",
+      "isolamento acustico",
+      "etics",
+      "lana di vetro",
+      "pannello isolante",
+      "webertherm",
+      "comfort G3"
+    ],
+    "url": "https://www.it.weber/prodotti/isolamento-termico-e-acustico/pannelli-isolanti-etics/pannelli-di-origine-naturale/webertherm-lv034"
+  },
+  {
+    "brand": "Weber",
+    "name": "webertherm AP60 TOP F",
+    "family": "Adesivo-rasante ad alte prestazioni per sistemi ETICS",
+    "keywords": [
+      "cappotto",
+      "facciata",
+      "adesivo",
+      "rasante",
+      "rasatura armata",
+      "etics",
+      "webertherm",
+      "AP60",
+      "collante pannelli"
+    ],
+    "url": "https://www.it.weber/prodotti/isolamento-termico-e-acustico/adesivi-e-rasanti-etics/prestazioni-elevate/webertherm-ap60-top-f"
+  },
+  {
+    "brand": "Weber",
+    "name": "webertherm AP60 TOP G",
+    "family": "Adesivo-rasante ad alte prestazioni per sistemi a cappotto",
+    "keywords": [
+      "cappotto",
+      "facciata",
+      "adesivo",
+      "rasante",
+      "rasatura armata",
+      "etics",
+      "webertherm",
+      "AP60",
+      "collante pannelli"
+    ],
+    "url": "https://www.it.weber/prodotti/isolamento-termico-e-acustico/adesivi-e-rasanti-etics/prestazioni-elevate/webertherm-ap60-top-g"
+  },
+  {
+    "brand": "Weber",
+    "name": "webertherm RE160",
+    "family": "Rete in fibra di vetro alcali-resistente per sistemi ETICS con ETA",
+    "keywords": [
+      "cappotto",
+      "facciata",
+      "rete",
+      "armatura",
+      "rasatura armata",
+      "fibra di vetro",
+      "etics",
+      "webertherm",
+      "RE160"
+    ],
+    "url": "https://www.it.weber/prodotti/isolamento-termico-e-acustico/componenti-etics/webertherm-re160"
   }
 ]
