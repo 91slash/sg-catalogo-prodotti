@@ -375,40 +375,45 @@
       "webertherm",
       "Isover Clima34"
     ],
-    "status": "Schema di sistema: pannello, collante, tasselli, rasante, rete e finitura devono appartenere alla configurazione ETICS selezionata e rispettare la relativa documentazione.",
+    "status": "Ciclo riferito a sistemi ETICS Weber certificati ETA: usare una configurazione completa e i componenti previsti nella relativa documentazione, senza sostituzioni arbitrarie.",
     "steps": [
       {
-        "title": "Preparazione del supporto",
-        "description": "Verificare planarità, coesione, umidità e compatibilità del supporto; risolvere infiltrazioni e parti distaccate prima del cappotto.",
-        "products": []
+        "title": "Scegliere un sistema ETICS completo",
+        "description": "Selezionare una configurazione certificata webertherm (ad esempio family black oppure comfort G3 con pannello LV034). Non comporre il cappotto mescolando componenti di sistemi ETA diversi.",
+        "products": [
+          "webertherm family black",
+          "webertherm LV034"
+        ]
       },
       {
-        "title": "Incollaggio e fissaggio isolante",
-        "description": "Posare pannelli isolanti con schema e fissaggi previsti dal sistema, curando sfalsamento dei giunti e raccordi.",
+        "title": "Preparare il supporto e incollare i pannelli",
+        "description": "Verificare coesione, planarità e umidità del supporto; applicare adesivo e fissaggi previsti dalla specifica configurazione ETA e posare i pannelli con giunti sfalsati.",
         "products": [
-          "Isover Clima34",
-          "Isover PLC",
-          "Isover PLN"
+          "webertherm AP60 TOP F",
+          "webertherm AP60 TOP G",
+          "webertherm LV034"
         ]
       },
       {
         "title": "Rasatura armata",
-        "description": "Applicare il rasante di sistema, annegare la rete alcali-resistente nella posizione prescritta e rinforzare angoli e aperture con accessori dedicati.",
+        "description": "Eseguire lo strato di rasatura con l’adesivo-rasante del sistema e annegare la rete alcali-resistente specificata. La rete RE160 è prevista per sistemi webertherm dotati di ETA; verificare la compatibilità con la configurazione scelta.",
         "products": [
-          "webertherm RE145"
+          "webertherm AP60 TOP F",
+          "webertherm AP60 TOP G",
+          "webertherm RE160"
         ]
       },
       {
         "title": "Primer e finitura",
-        "description": "Dopo la maturazione prevista, applicare il primer e la finitura colorata compatibili con il sistema ETICS.",
+        "description": "Dopo i tempi di maturazione prescritti, applicare primer e rivestimento colorato previsti dal sistema scelto, curando imbotti, gocciolatoi, zoccolatura e raccordi.",
         "products": [
           "webercote silicacover L",
           "webercote siloxcover L"
         ]
       }
     ],
-    "source": "https://www.it.weber/files/it/2025-07/Cat_Sistemi%20per%20L%27isolamento%20Esterno%20della%20Facciata_0.pdf",
-    "sourceLabel": "Manuale tecnico Weber: sistemi di facciata"
+    "source": "https://www.it.weber/prodotti/isolamento-termico-e-acustico/sistemi-di-isolamento-termico-cappotto-etics/sistemi-con-pannelli-eps/webertherm-family-black",
+    "sourceLabel": "Sistema ufficiale Weber webertherm family black"
   },
   {
     "id": "intonaco-rasatura-interna",
