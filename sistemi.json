@@ -150,5 +150,308 @@
     ],
     "source": "https://www.it.weber/prodotti/soluzioni-limpermeabilizzazione/impermeabilizzanti-cementizi/impermeabilizzanti-elasto-cementizi/weberdry-elasto1-top",
     "sourceLabel": "Scheda prodotto Weber"
+  },
+  {
+    "id": "parete-divisoria-cartongesso",
+    "title": "Realizzare una parete divisoria in cartongesso",
+    "subtitle": "Sistema a secco Gyproc con possibile isolamento termoacustico",
+    "keywords": [
+      "parete",
+      "parete divisoria",
+      "divisoria",
+      "cartongesso",
+      "lastra",
+      "montanti",
+      "guide",
+      "profili",
+      "isolamento acustico",
+      "rumore",
+      "fonoisolante",
+      "parete interna",
+      "Gyproc 4Pro",
+      "Wallboard",
+      "Habito",
+      "Arena34",
+      "AcustiPAR"
+    ],
+    "status": "Schema orientativo: scegliere la scheda di sistema Gyproc in base ad altezza, prestazione acustica, resistenza al fuoco e carichi.",
+    "steps": [
+      {
+        "title": "Tracciamento e struttura",
+        "description": "Tracciare la parete e montare guide e montanti metallici della tipologia e interasse previsti dalla scheda di sistema.",
+        "products": [
+          "Gyproc Metalframe montanti e guide parete"
+        ]
+      },
+      {
+        "title": "Inserimento dell’isolante",
+        "description": "Inserire l’isolante nella cavità senza vuoti e senza comprimerlo; selezionare spessore e prodotto in funzione della prestazione richiesta.",
+        "products": [
+          "Isover Arena34",
+          "Isover AcustiPAR 4+"
+        ]
+      },
+      {
+        "title": "Chiusura con lastre",
+        "description": "Avvitare le lastre prescritte su uno o entrambi i lati, sfalsando i giunti secondo la configurazione di sistema.",
+        "products": [
+          "Gyproc 4Pro®",
+          "Gyproc Wallboard",
+          "Gyproc Habito® Forte"
+        ]
+      },
+      {
+        "title": "Trattamento dei giunti",
+        "description": "Trattare giunti, teste delle viti e angoli con il sistema di stuccatura compatibile; completare la finitura prima della decorazione.",
+        "products": [
+          "Gyproc EvoPlus Premium"
+        ]
+      }
+    ],
+    "source": "https://www.gyproc.it/Documenti%20correlati/cataloghi/cat-walls-ceilings-sistemi-integrati-edilizia-2026.pdf",
+    "sourceLabel": "Catalogo sistemi Gyproc 2026"
+  },
+  {
+    "id": "controparete-acustica",
+    "title": "Isolare acusticamente una parete esistente",
+    "subtitle": "Controparete a secco disaccoppiata con lana minerale",
+    "keywords": [
+      "controparete",
+      "isolamento acustico",
+      "insonorizzare",
+      "rumore",
+      "vicini",
+      "parete esistente",
+      "lana minerale",
+      "lana vetro",
+      "acustica",
+      "Gyproc",
+      "Isover"
+    ],
+    "status": "Schema orientativo; la prestazione dipende da struttura, disaccoppiamento, tenuta perimetrale e dettagli esecutivi.",
+    "steps": [
+      {
+        "title": "Verifica e preparazione",
+        "description": "Controllare la parete esistente e risolvere fessure e passaggi d’aria; prevedere nastri resilienti e dettagli per limitare i ponti acustici.",
+        "products": []
+      },
+      {
+        "title": "Struttura indipendente",
+        "description": "Realizzare una struttura metallica davanti alla parete, evitando collegamenti rigidi non previsti dal sistema.",
+        "products": [
+          "Gyproc Metalframe montanti e guide parete"
+        ]
+      },
+      {
+        "title": "Riempimento della cavità",
+        "description": "Inserire lana minerale acustica con continuità, senza lasciare vuoti.",
+        "products": [
+          "Isover AcustiPAR 4+",
+          "Isover Arena34"
+        ]
+      },
+      {
+        "title": "Lastre e sigillature",
+        "description": "Chiudere con la stratigrafia di lastre prevista dal sistema e sigillare accuratamente il perimetro e i punti di attraversamento.",
+        "products": [
+          "Gyproc 4Pro®",
+          "Gyproc Wallboard",
+          "Gyproc EvoPlus Premium"
+        ]
+      }
+    ],
+    "source": "https://www.gyproc.it/Documenti%20correlati/cataloghi/cat-walls-ceilings-sistemi-integrati-edilizia-2026.pdf",
+    "sourceLabel": "Catalogo sistemi Gyproc 2026"
+  },
+  {
+    "id": "controsoffitto-acustico",
+    "title": "Realizzare un controsoffitto acustico",
+    "subtitle": "Sistema a secco o modulare per migliorare comfort e assorbimento acustico",
+    "keywords": [
+      "controsoffitto",
+      "soffitto",
+      "acustica",
+      "rumore",
+      "fonoassorbente",
+      "pannelli acustici",
+      "Ecophon",
+      "Gyptone",
+      "isola acustica"
+    ],
+    "status": "Soluzioni e prestazioni variano tra controsoffitto continuo, modulare e baffle; verificare la scheda del sistema scelto.",
+    "steps": [
+      {
+        "title": "Definire la soluzione",
+        "description": "Scegliere tra controsoffitto continuo in lastre, pannelli modulari o elementi acustici sospesi in base a estetica, accessibilità e assorbimento richiesto.",
+        "products": [
+          "Gyproc Gyptone® Quattro 20 Activ’Air®",
+          "Ecophon Focus™",
+          "Ecophon Master™",
+          "Ecophon Gedina™",
+          "Ecophon Solo™"
+        ]
+      },
+      {
+        "title": "Sospensione e struttura",
+        "description": "Posizionare pendini e struttura secondo le quote e i carichi previsti dal sistema; coordinare impianti e botole.",
+        "products": [
+          "Gyproc Metalframe montanti e guide parete"
+        ]
+      },
+      {
+        "title": "Installazione e finitura",
+        "description": "Montare lastre o pannelli rispettando il modulo, i bordi e le istruzioni del produttore. Per pannelli acustici, non coprire o verniciare la superficie assorbente se non ammesso.",
+        "products": [
+          "Ecophon Focus™",
+          "Ecophon Hygiene™",
+          "Ecophon Akusto™ Wall"
+        ]
+      }
+    ],
+    "source": "https://www.gyproc.it/Documenti%20correlati/cataloghi/cat-walls-ceilings-sistemi-integrati-edilizia-2026.pdf",
+    "sourceLabel": "Catalogo sistemi Gyproc 2026"
+  },
+  {
+    "id": "insufflaggio-intercapedine-sottotetto",
+    "title": "Isolare una parete in intercapedine o un sottotetto con insufflaggio",
+    "subtitle": "Lana di vetro in fiocchi Isover Insulsafe33",
+    "keywords": [
+      "insufflaggio",
+      "intercapedine",
+      "parete vuota",
+      "muro freddo",
+      "sottotetto",
+      "solaio",
+      "isolamento termico",
+      "isolamento acustico",
+      "lana di vetro",
+      "fiocchi",
+      "Isover Insulsafe33"
+    ],
+    "status": "Soluzione descritta da Isover; occorre verificare cavità, accessibilità, densità di posa e idoneità del supporto prima dell’intervento.",
+    "steps": [
+      {
+        "title": "Sopralluogo e verifica cavità",
+        "description": "Verificare continuità, spessore, presenza di detriti o ostacoli e condizioni di umidità. Non insufflare in cavità non idonee o con infiltrazioni attive.",
+        "products": []
+      },
+      {
+        "title": "Foratura e preparazione",
+        "description": "Predisporre i fori e l’attrezzatura di insufflaggio secondo la procedura dell’installatore e le caratteristiche della parete.",
+        "products": [
+          "Isover Insulsafe33"
+        ]
+      },
+      {
+        "title": "Insufflaggio controllato",
+        "description": "Insufflare dal basso verso l’alto per le pareti, distribuendo il materiale in modo uniforme e rispettando la densità indicata; nel sottotetto non abitabile la posa può essere libera sopra il solaio.",
+        "products": [
+          "Isover Insulsafe33"
+        ]
+      },
+      {
+        "title": "Chiusura e controllo",
+        "description": "Chiudere i fori, ripristinare la finitura e verificare la corretta distribuzione del materiale.",
+        "products": []
+      }
+    ],
+    "source": "https://www.isover.it/insufflaggio",
+    "sourceLabel": "Soluzione ufficiale Isover: insufflaggio"
+  },
+  {
+    "id": "cappotto-facciata",
+    "title": "Isolare una facciata con sistema a cappotto",
+    "subtitle": "Sistema ETICS: pannello isolante, fissaggio, rasatura armata e finitura",
+    "keywords": [
+      "cappotto",
+      "facciata",
+      "isolamento esterno",
+      "isolamento termico",
+      "isolante",
+      "pannello",
+      "rasatura armata",
+      "rete",
+      "intonaco esterno",
+      "webertherm",
+      "Isover Clima34"
+    ],
+    "status": "Schema di sistema: pannello, collante, tasselli, rasante, rete e finitura devono appartenere alla configurazione ETICS selezionata e rispettare la relativa documentazione.",
+    "steps": [
+      {
+        "title": "Preparazione del supporto",
+        "description": "Verificare planarità, coesione, umidità e compatibilità del supporto; risolvere infiltrazioni e parti distaccate prima del cappotto.",
+        "products": []
+      },
+      {
+        "title": "Incollaggio e fissaggio isolante",
+        "description": "Posare pannelli isolanti con schema e fissaggi previsti dal sistema, curando sfalsamento dei giunti e raccordi.",
+        "products": [
+          "Isover Clima34",
+          "Isover PLC",
+          "Isover PLN"
+        ]
+      },
+      {
+        "title": "Rasatura armata",
+        "description": "Applicare il rasante di sistema, annegare la rete alcali-resistente nella posizione prescritta e rinforzare angoli e aperture con accessori dedicati.",
+        "products": [
+          "webertherm RE145"
+        ]
+      },
+      {
+        "title": "Primer e finitura",
+        "description": "Dopo la maturazione prevista, applicare il primer e la finitura colorata compatibili con il sistema ETICS.",
+        "products": [
+          "webercote silicacover L",
+          "webercote siloxcover L"
+        ]
+      }
+    ],
+    "source": "https://www.it.weber/files/it/2025-07/Cat_Sistemi%20per%20L%27isolamento%20Esterno%20della%20Facciata_0.pdf",
+    "sourceLabel": "Manuale tecnico Weber: sistemi di facciata"
+  },
+  {
+    "id": "intonaco-rasatura-interna",
+    "title": "Preparare e rasare una parete interna",
+    "subtitle": "Regolarizzazione del supporto e finitura prima della pittura",
+    "keywords": [
+      "intonaco",
+      "rasatura",
+      "rasante",
+      "parete interna",
+      "muro",
+      "finitura",
+      "stucco",
+      "cartongesso",
+      "pittura",
+      "Gyproc EvoPlus"
+    ],
+    "status": "Schema generale di preparazione; scegliere il prodotto in base a supporto, spessore e finitura richiesta.",
+    "steps": [
+      {
+        "title": "Controllo del supporto",
+        "description": "Rimuovere parti incoerenti, polvere e contaminanti; verificare che il supporto sia asciutto e stabile.",
+        "products": []
+      },
+      {
+        "title": "Ripristino e regolarizzazione",
+        "description": "Riparare difetti e dislivelli con materiale idoneo al supporto e agli spessori ammessi.",
+        "products": []
+      },
+      {
+        "title": "Rasatura o stuccatura",
+        "description": "Applicare il rasante o lo stucco adatto; su cartongesso trattare giunti e teste delle viti con il ciclo previsto.",
+        "products": [
+          "Gyproc EvoPlus Premium"
+        ]
+      },
+      {
+        "title": "Carteggiatura e decorazione",
+        "description": "A completa asciugatura, carteggiare se previsto, rimuovere la polvere e applicare primer e pittura compatibili.",
+        "products": []
+      }
+    ],
+    "source": "https://www.gyproc.it/area-download",
+    "sourceLabel": "Documentazione e schede sistema Gyproc"
   }
 ]
